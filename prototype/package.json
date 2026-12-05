@@ -1,0 +1,7 @@
+{
+  "name": "harmony-healthcare-website",
+  "version": "1.0.0",
+  "description": "Harmony Healthcare - The Respiratory Clinic (Dr. Sandeep Yadav)",
+  "private": true,
+  "scripts": { "start": "npx serve ." }
+}
